@@ -314,7 +314,7 @@
           col("More", MORE) + col("Projects", PROJECTS.map(function (p) { return { id: p.id, href: p.href, en: p.en }; })) +
           col("Libraries", LIBRARIES.map(function (p) { return { id: p.id, href: p.href, en: p.en }; })) +
           '<div class="rkm-foot"><a href="https://wa.me/94742252980" target="_blank" rel="noopener">WhatsApp +94 74 225 2980</a>' +
-            '<a href="mailto:rideekanda@gmail.com">rideekanda@gmail.com</a><span class="rkm-social">' +
+            '<a href="mailto:support@rideekanda.com">support@rideekanda.com</a><span class="rkm-social">' +
             '<a href="https://www.facebook.com/rideekandaforest" target="_blank" rel="noopener">Facebook</a>' +
             '<a href="https://www.instagram.com/rideekanda.monastery/" target="_blank" rel="noopener">Instagram</a>' +
             '<a href="https://youtube.com/c/RideekandaForestMonastery" target="_blank" rel="noopener">YouTube</a></span></div>' +

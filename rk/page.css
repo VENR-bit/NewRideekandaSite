@@ -183,3 +183,10 @@ html[lang="si"] .prose p, html[lang="si"] .sec-lead, html[lang="si"] .notes p, h
 html[lang="si"] .split-line-mask { padding: .22em .08em .3em 0; margin: -.22em -.08em -.3em 0; }
 html[lang="si"] .tl li.is-now h3::after { content: "දැන්"; letter-spacing: 0; font-size: .8rem; }
 html[lang="si"] .tch-cred { line-height: 1.9; }
+
+/* teacher's own e-mail line under the credentials (Rewatha Thero's profile) */
+.tch-mail { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1rem; margin-top: -.4rem; font-size: .9rem; }
+.tch-mail span { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--forest-mute); }
+html[lang="si"] .tch-mail span { letter-spacing: 0; text-transform: none; font-size: .8rem; }
+.tch-mail a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .25em; }
+.tch-mail a:hover { text-decoration-color: currentColor; }

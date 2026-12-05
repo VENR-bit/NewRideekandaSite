@@ -29,7 +29,7 @@ assets/lotus.png   — monastery mark
 
 ## Contact details rendered on the page
 
-- Email — `rideekanda@gmail.com`
+- Email — `support@rideekanda.com`
 - WhatsApp / Phone — `+94 74 225 2980`
 - Web — `www.rideekanda.com`
 

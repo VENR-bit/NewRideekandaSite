@@ -143,7 +143,7 @@ out = '''<!DOCTYPE html>
       </ul></div>
       <div class="menu-foot" style="font-family:var(--f-text)">
         <a href="https://wa.me/94742252980" target="_blank" rel="noopener">WhatsApp +94 74 225 2980</a>
-        <a href="mailto:rideekanda@gmail.com">rideekanda@gmail.com</a>
+        <a href="mailto:support@rideekanda.com">support@rideekanda.com</a>
         <span class="menu-social">
           <a href="https://www.facebook.com/rideekandaforest" target="_blank" rel="noopener">Facebook</a>
           <a href="https://www.instagram.com/rideekanda.monastery/" target="_blank" rel="noopener">Instagram</a>
@@ -311,7 +311,7 @@ out = '''<!DOCTYPE html>
     <dl class="visit-meta" style="font-family:var(--f-text)">
       <div class="reveal"><dt style="font-family:var(--f-si);letter-spacing:.02em;text-transform:none;font-size:.9rem">%(tagline)s</dt><dd><a href="https://maps.app.goo.gl/3Gb3nt8qaPqdSTgB9" target="_blank" rel="noopener">Google Maps ↗</a></dd></div>
       <div class="reveal"><dt>WhatsApp</dt><dd><a href="https://wa.me/94742252980" target="_blank" rel="noopener">+94 74 225 2980</a></dd></div>
-      <div class="reveal"><dt>Email</dt><dd><a href="mailto:rideekanda@gmail.com">rideekanda@gmail.com</a></dd></div>
+      <div class="reveal"><dt>Email</dt><dd><a href="mailto:support@rideekanda.com">support@rideekanda.com</a></dd></div>
     </dl>
   </div>
 </section>
