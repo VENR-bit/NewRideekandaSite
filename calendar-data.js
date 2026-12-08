@@ -79,6 +79,7 @@ window.RK_CALENDAR = {
     { start: "2026-12-07", end: "2026-12-14", name: "7-Day Concentration & Vipassana Retreat" },
 
     { start: "2027-01-16", end: "2027-01-23", name: "7-Day Concentration & Vipassana Retreat" },
+    { start: "2027-01-24", end: "2027-01-31", name: "7-Day Concentration & Vipassana Retreat" },
     { start: "2027-02-01", end: "2027-02-08", name: "7-Day Concentration & Vipassana Retreat" },
     { start: "2027-03-02", end: "2027-03-09", name: "7-Day Concentration & Vipassana Retreat" },
     { start: "2027-03-23", end: "2027-03-30", name: "7-Day Concentration & Vipassana Retreat" },

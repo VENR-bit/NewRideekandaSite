@@ -335,7 +335,7 @@ out = '''<!DOCTYPE html>
   </div>
 </footer>
 
-<script src="../calendar-data.js?v=31"></script>
+<script src="../calendar-data.js?v=32"></script>
 <script src="../daily-routine/routine-data.js?v=1"></script>
 <script src="../rk/vendor/gsap.min.js"></script>
 <script src="../rk/vendor/ScrollTrigger.min.js"></script>
