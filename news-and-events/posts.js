@@ -28,6 +28,16 @@
    ────────────────────────────────────────────────────────────── */
 window.NEWS_POSTS = [
   {
+    title: "7-Day Vipassanā Retreat — December 2026",
+    date: "2026-12-14",
+    type: "Event",
+    when: "7–14 December 2026 · 7 days",
+    excerpt: "December in the canopy—quiet rooms, steady breath, and the simple clarity of noble silence.",
+    body: "December in the canopy—quiet rooms, steady breath, and the simple clarity of noble silence.\nGrateful for the teachers, sangha, and forest sanctuary that hold this space at Rideekanda.\n#Rideekanda #VipassanaMeditation #SriLankaForestTradition #NobleSilence #ContemplativeLife",
+    image: "post-44f.jpg",
+    images: ["post-44f.jpg", "post-44a.jpg", "post-44b.jpg", "post-44c.jpg", "post-44d.jpg", "post-44e.jpg", "post-44g.jpg", "post-44h.jpg"]
+  },
+  {
     title: "Kathina Robe Offering Ceremony 2026",
     date: "2026-11-09",
     type: "Event",
